@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>S. Mayuri Darshini | ECE Portfolio</title>
+<meta name="claude:search" content="Portfolio of S. Mayuri Darshini, an Electronics and Communication Engineering student. It has draggable 3D models of electronics boards, a chip and an antenna, plus projects, internships, skills and education in a rose and wine palette.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF8F5;--soft:#F3DCE0;--blush:#E8C4CB;--rose:#B98791;--wine:#75434D;--ink:#4A2932;--head:#75434D;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#2a161c;--soft:#4A2932;--blush:#75434D;--ink:#FFF8F5;--head:#E8C4CB;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#2a161c;--soft:#4A2932;--blush:#75434D;--ink:#FFF8F5;--head:#E8C4CB;color-scheme:dark}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 'Instrument Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.05;color:var(--head)}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:20px;justify-content:flex-end;padding-top:18px;font-weight:600}nav a{text-decoration:none}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center;padding-top:40px;padding-bottom:60px}
+h1{font-size:clamp(3rem,8vw,5.8rem);font-weight:800;letter-spacing:-.03em;margin-bottom:18px}
+.btn{display:inline-block;margin:22px 8px 0 0;padding:11px 20px;border-radius:40px;background:#75434D;color:#FFF8F5;text-decoration:none;font-weight:600}
+.btn+.btn{background:var(--soft);color:var(--ink)}
+.stage{background:radial-gradient(circle at 50% 35%,#75434D,#4A2932 75%);border-radius:220px 220px 24px 24px;padding:20px 14px;color:#FFF8F5;text-align:center}
+canvas{width:100%;height:400px;display:block;touch-action:pan-y;cursor:grab}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.tabs button{font:600 14px 'Instrument Sans',sans-serif;border:1px solid #B98791;background:none;color:#FFF8F5;padding:6px 13px;border-radius:30px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#E8C4CB;color:#4A2932}
+section{padding-top:56px;padding-bottom:20px}h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:26px}
+.proj{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center;margin-bottom:18px;background:var(--soft);border-radius:24px;padding:20px}
+.proj img{width:100%;background:#4A2932;border-radius:16px}
+h3{font-size:1.35rem;margin-bottom:8px}small{font-size:.9rem;font-weight:600;display:block;margin-bottom:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.line{border-top:2px solid var(--blush);padding:16px 0}
+.chips span{display:inline-block;background:var(--blush);border-radius:30px;padding:3px 13px;margin:0 6px 8px 0}
+ul{padding-left:20px}
+footer{background:#4A2932;color:#FFF8F5;margin-top:60px;padding:44px 0}footer h2{color:#F3DCE0}footer a{margin-right:20px;display:inline-block}
+@media(max-width:760px){.hero,.two,.proj{grid-template-columns:1fr}canvas{height:320px}}
+</style></head><body>
+<nav class="w"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header class="w hero">
+<div><h1>S. Mayuri Darshini</h1>
+<p>Electronics and Communication Engineering student at CHRIST (Deemed to be University), Bengaluru, batch 2024–28. I build with embedded systems and robotics, and I’m interested in antenna design and cybersecurity.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="stage"><canvas id="c" role="img" aria-label="Rotating 3D electronics model"></canvas>
+<div class="tabs" id="tabs"></div><p><small style="margin:10px 0 0">Drag to rotate 360°</small></p></div>
+</header>
+<main>
+<section class="w" id="projects"><h2>Projects</h2><div id="list"></div></section>
+<section class="w two" id="experience"><div><h2>Internships</h2>
+<div class="line"><h3>RF Engineering Intern</h3><small>Centre of Excellence</small><p>Designed, simulated and optimised antennas in ANSYS HFSS, with electromagnetic analysis.</p></div>
+<div class="line"><h3>E-Mobility Lab Intern</h3><small>Centre of Excellence</small><p>Worked with a team on a Virtual Driving Machine project covering e-mobility concepts and system development.</p></div></div>
+<div><h2>Leadership</h2>
+<div class="line"><h3>Student Council Member and Class Representative</h3><small>June 2025 – May 2026</small><p>Elected liaison between students and faculty; coordinated class participation in academic events.</p></div>
+<div class="line"><h3>IEEE Robotics and Automation Hackathon</h3><small>24 hours</small><p>Independently developed the hardware and mechanical side of a terrain-adaptive robot.</p></div>
+<div class="line"><h3>Service and sport</h3><p>Volunteer in community service, now preparing an NGO field visit for Service Learning. Played badminton, throwball and handball in teams. Attended the ISRO/CHRIST GSLV design talk (July 2025).</p></div></div></section>
+<section class="w two" id="skills"><div><h2>Skills</h2>
+<h3>Programming</h3><p class="chips"><span>C</span><span>C++</span><span>Python</span></p>
+<h3>Hardware and embedded</h3><p class="chips"><span>ESP32</span><span>Arduino</span><span>Sensor integration</span><span>Relay interfacing</span><span>Hardware testing</span></p>
+<h3>Tools</h3><p class="chips"><span>ANSYS HFSS</span><span>MATLAB</span><span>Microsoft Excel</span></p>
+<h3>Domains</h3><p class="chips"><span>RF and microwave</span><span>Antenna design</span><span>Embedded systems</span><span>IoT</span></p>
+<h3>Languages</h3><p>English (proficient), Kannada, Tamil and Telugu (fluent), Hindi (conversational)</p></div>
+<div><h2>Certifications</h2><ul>
+<li>Troubleshooting Electronic Circuits with Computer-Aided Tools, CHRIST (Mar 2026)</li><li>Automation and Data Science Program, CHRIST (Feb 2026)</li><li>Microcontrollers and Applications, CHRIST (Oct 2025)</li><li>MATLAB Onramp, MathWorks (Oct 2025)</li><li>Cyber Security, Cisco Networking Academy (Jun 2025)</li><li>Python Developer Course, Udemy (Mar 2025)</li><li>Ethical Hacking Course, Udemy (Jan 2025)</li></ul></div></section>
+<section class="w"><h2>Education</h2>
+<div class="line"><h3>B.Tech in Electronics and Communication Engineering</h3><p>CHRIST (Deemed to be University), Jul 2024 – present. CGPA 7.85/10</p></div>
+<div class="line"><h3>Class XII, CBSE: 72%</h3><p>National Model Senior Secondary School, Coimbatore, Apr 2024</p></div>
+<div class="line"><h3>Class X, ICSE: 76%</h3><p>Lawrence High School, Bengaluru, Apr 2022</p></div></section>
+</main>
+<footer id="contact"><div class="w"><h2>Let’s talk</h2>
+<a href="mailto:mayuridarshinisrinivasan@gmail.com">mayuridarshinisrinivasan@gmail.com</a><a href="https://linkedin.com/in/s-mayuri-darshini-1a397a315" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/mayuridarshini-prog/MAYURI" target="_blank" rel="noopener">GitHub</a></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const P=[['Line following robot','Arduino Uno, IR sensors, L298N, DC motors','Team project: assembled the hardware, interfaced the sensors, then tested and troubleshot the robot.',6],
+['SatLink-DT: satellite link digital twin','MATLAB','Simulated adaptive BPSK/QPSK communication with channel impairments, with a dashboard for SNR, BER, throughput and transmission mode.',7],
+['Laser security alarm','Arduino Uno, laser diode, LDR, buzzer','Designed and programmed an intrusion alarm that sounds when the laser beam is broken.',8],
+['Waste segregation system','Arduino, sensors','Integrated sensors to classify waste and programmed the controls to automate sorting.',9]];
+list.innerHTML=P.map((p,i)=>`<article class="proj"><img id="i${i}" alt="3D illustration of ${p[0]}"><div><h3>${p[0]}</h3><small>${p[1]}</small><p>${p[2]}</p></div></article>`).join('');
+if(window.THREE){
+const T=THREE,M=c=>new T.MeshStandardMaterial({color:c,roughness:.45,metalness:.35});
+const gold=0xe0b866,silver=0xd8d4d6,black=0x1d1a1c;
+function add(g,geo,c,x,y,z){const m=new T.Mesh(geo,M(c));m.position.set(x,y,z);g.add(m);return m}
+const box=(g,w,h,d,c,x=0,y=0,z=0)=>add(g,new T.BoxGeometry(w,h,d),c,x,y,z);
+const cyl=(g,r,h,c,x,y,z)=>add(g,new T.CylinderGeometry(r,r,h,24),c,x,y,z);
+const pins=(g,x,z,n,s)=>{for(let i=0;i<n;i++){box(g,.09,.1,.09,black,x+i*s,.14,z);box(g,.04,.3,.04,gold,x+i*s,.27,z)}};
+function chip(g,s,x,z){box(g,s,.22,s,black,x,.2,z);for(let i=0;i<6;i++){const o=-s/2+s*(i+.5)/6;[-1,1].forEach(k=>{box(g,.18,.05,.06,silver,x+k*(s/2+.07),.14,z+o);box(g,.06,.05,.18,silver,x+o,.14,z+k*(s/2+.07))})}cyl(g,.05,.02,silver,x-s/3,.32,z-s/3)}
+function board(g,w,d,c){box(g,w,.14,d,c);[-1,1].forEach(a=>[-1,1].forEach(b=>cyl(g,.11,.16,gold,a*(w/2-.2),0,b*(d/2-.2))))}
+function traces(g,w,d){for(let i=0;i<14;i++){const z=-d/2+.25+i*(d-.5)/13,x=(i%5-2)*.3;box(g,w*.35,.02,.03,gold,x,.08,z);cyl(g,.05,.03,gold,x+w*.175,.08,z)}}
+const make=[
+g=>{board(g,4,2.8,0x2f6b4f);traces(g,4,2.8);chip(g,.8,0,0);for(let i=0;i<4;i++){cyl(g,.17,.5,0x75434d,-1.5+i*.4,.32,-.9);box(g,.3,.12,.14,0xc9a27a,.7+i*.3,.14,.9)}pins(g,-1.5,1.15,9,.18)},
+g=>{chip(g,2.2,0,0);box(g,1.2,.04,1.2,0x75434d,0,.33,0)},
+g=>{board(g,4,2.7,0x2e7d4f);chip(g,.8,-.4,0);box(g,.6,.15,.7,silver,.55,.15,0);for(let i=0;i<3;i++)box(g,.7,.5,.55,silver,1.75,.32,-.85+i*.82);pins(g,-1.7,-1.1,20,.13);pins(g,-1.7,-.95,20,.13);box(g,.4,.18,.3,silver,-1.2,.16,1.3)},
+g=>{board(g,3.8,2.7,0x12707f);box(g,1.8,.25,.45,black,.3,.2,.45);for(let i=0;i<14;i++)[.14,.76].forEach(z=>box(g,.06,.1,.1,silver,-.5+i*.123,.12,z));box(g,.8,.5,.65,silver,-1.7,.32,-.6);box(g,.75,.45,.55,black,-1.7,.3,.75);pins(g,-.6,-1.15,14,.16);pins(g,-.3,1.15,12,.16);cyl(g,.15,.4,silver,-.7,.27,-.4)},
+g=>{board(g,1.8,3.4,black);box(g,1.2,.2,1.5,silver,0,.17,-.45);for(let i=0;i<5;i++)box(g,i%2?.1:.9,.02,i%2?.2:.06,gold,i%2?(i==1?.4:-.4):0,.09,-1.55+i*.07);for(let i=0;i<15;i++)[-.78,.78].forEach(x=>box(g,.1,.3,.08,gold,x,-.1,-1.3+i*.19));box(g,.5,.2,.35,silver,0,.17,1.6)},
+g=>{box(g,3.47,.14,3.83,0x95b597);const s=new T.Shape,u=v=>v/60,Y=v=>(v-125)/60,a=Math.asin(14/60);for(let i=0;i<=80;i++){const t=Math.PI/2-a-i*(2*Math.PI-2*a)/80,x=u(60*Math.cos(t)),y=Y(95+84*Math.sin(t));i?s.lineTo(x,y):s.moveTo(x,y)}[[-14,118],[-6,118],[-6,240],[6,240],[6,118],[14,118]].forEach(p=>s.lineTo(u(p[0]),Y(p[1])));const geo=new T.ExtrudeGeometry(s,{depth:.04,bevelEnabled:false});geo.rotateX(Math.PI/2);add(g,geo,0x9b4527,0,.11,0)},
+g=>{box(g,4.2,.06,3.4,0xfff8f5,0,-.5,0);box(g,.45,.02,3.4,black,0,-.45,0);box(g,1.7,.15,2,0xb98791,0,.05,0);[-1,1].forEach(k=>cyl(g,.45,.25,black,k*1.05,-.05,-.5).rotation.z=Math.PI/2);box(g,1,.12,.8,0x12707f,0,.2,-.4);box(g,.8,.25,.6,0xc0392b,0,.25,.35);[-.45,0,.45].forEach(x=>{box(g,.3,.1,.25,black,x,-.15,1.1);cyl(g,.07,.1,0xff5555,x,-.23,1.1)})},
+g=>{box(g,.9,.9,1.1,gold);[-1,1].forEach(k=>{box(g,.5,.08,.08,silver,k*.65,0,0);for(let i=0;i<3;i++)box(g,.42,.06,.9,0x2b4c8c,k*(1.15+i*.46),0,0)});const d=add(g,new T.SphereGeometry(.6,24,12,0,Math.PI*2,0,.9),0xfff8f5,0,1.2,0);d.rotation.x=Math.PI;d.material.side=T.DoubleSide;cyl(g,.04,.5,silver,0,.6,0);[.5,.8,1.1].forEach(r=>add(g,new T.TorusGeometry(r,.025,8,40,1.6),0xe8c4cb,0,-.5,.6).rotation.z=-2.37)},
+g=>{box(g,4,.12,2.2,0x75434d,0,-.6,0);box(g,.5,.7,.6,black,-1.6,-.2,0);cyl(g,.16,.5,silver,-1.2,0,0).rotation.z=Math.PI/2;box(g,2.4,.05,.05,0xff2233,.25,0,0);box(g,.5,.7,.6,0x2f6b4f,1.7,-.2,0);cyl(g,.2,.1,gold,1.4,0,0).rotation.z=Math.PI/2;cyl(g,.45,.35,black,0,-.37,.65);cyl(g,.1,.37,silver,0,-.35,.65)},
+g=>{[0x2f6b4f,0x2b5c9c,0xa83a3a].forEach((col,i)=>{const x=(i-1)*1.35;box(g,1.05,1.5,1,col,x,0,0);box(g,1.15,.14,1.1,black,x,.82,0);box(g,.55,.08,.2,silver,x,.91,0);box(g,.45,.45,.03,0xfff8f5,x,.05,.51)});box(g,4.2,.12,1.5,0xb98791,0,-.81,0)}
+];
+const R=new T.WebGLRenderer({canvas:c,antialias:true,alpha:true,preserveDrawingBuffer:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new T.Scene,cam=new T.PerspectiveCamera(36,1,.1,100);cam.position.set(0,4,6.2);cam.lookAt(0,0,0);
+S.add(new T.HemisphereLight(0xfff8f5,0x4a2932,1.1));const L=new T.DirectionalLight(0xffffff,.8);L.position.set(3,6,4);S.add(L);
+const G=make.map(f=>{const g=new T.Group;f(g);g.visible=false;S.add(g);return g});
+R.setSize(480,360,false);cam.aspect=4/3;cam.updateProjectionMatrix();
+P.forEach((p,i)=>{const g=G[p[3]];g.visible=true;g.rotation.y=.5;R.render(S,cam);document.getElementById('i'+i).src=c.toDataURL();g.visible=false});
+let cur=0,rx=0,ry=.5,drag=null;
+const names=['PCB','IC chip','Raspberry Pi','Arduino Uno','ESP32','Antenna'];
+let since=0;function show(i){cur=i;since=performance.now();G.forEach((g,k)=>g.visible=k==i);[...tabs.children].forEach((b,k)=>b.setAttribute('aria-pressed',k==i))}
+names.forEach((n,i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>show(i);tabs.append(b)});show(0);
+c.onpointerdown=e=>{drag=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};
+c.onpointerup=c.onpointercancel=()=>{drag=null;since=performance.now()};
+c.onpointermove=e=>{if(!drag)return;ry+=(e.clientX-drag[0])*.01;rx=Math.max(-.7,Math.min(1,rx+(e.clientY-drag[1])*.008));drag=[e.clientX,e.clientY]};
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function loop(){const w=c.clientWidth,h=c.clientHeight,pr=R.getPixelRatio();
+if(c.width!=Math.floor(w*pr)||c.height!=Math.floor(h*pr)){R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+if(!drag&&!still){ry+=.012;if(performance.now()-since>3000)show((cur+1)%names.length)}G[cur].rotation.set(rx,ry,0);G[cur].scale.setScalar(Math.min(1,w/h));R.render(S,cam);requestAnimationFrame(loop)})();
+}
+</script></body></html>
